@@ -69,7 +69,7 @@ resource "azurerm_windows_virtual_machine" "example" {
   location            = var.location
   size                = var.size_vm_windows_definition
   admin_username      = var.user_windows_name
-  admin_password      = "P@$$w0rd1234!"
+  admin_password      = var.admin_password_windows
   #availability_set_id = azurerm_availability_set.DemoAset.id
   network_interface_ids = [
     element(azurerm_network_interface.example.*.id, count.index)
