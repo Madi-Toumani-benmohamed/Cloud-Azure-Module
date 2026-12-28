@@ -148,3 +148,8 @@ default = [
     ]
 }
 
+variable "admin_password_windows" {
+  description = "Mot de passe administrateur de la VM Windows. À fournir via la variable d'environnement TF_VAR_admin_password_windows ou un fichier .tfvars non versionné ; ne jamais le committer en clair."
+  type        = string
+  sensitive   = true
+}
